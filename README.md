@@ -1,6 +1,6 @@
-# borrriiii.github.io
+# Katelyn-mai.github.io
 
-个人主页，托管在 GitHub Pages：<https://borrriiii.github.io/>
+个人主页，托管在 GitHub Pages：<https://katelyn-mai.github.io/>
 
 ## 结构
 
