@@ -1,0 +1,12 @@
+# 忽略临时文件与截图
+shot-*.png
+desk-*.png
+mob-*.png
+crop-*.png
+*_slice*.png
+_check.js
+
+# 原始未裁剪照片与系统文件
+微信图片_*.jpg
+Thumbs.db
+.DS_Store
