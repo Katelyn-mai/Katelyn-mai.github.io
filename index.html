@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
@@ -345,6 +345,61 @@
     transform:rotate(-2deg);
   }
 
+  /* ---------- 随手拍照片带 ---------- */
+  .strip-note{
+    text-align:right;
+    font-family:"Ma Shan Zheng",cursive;
+    font-size:clamp(.8rem,2vw,1rem);
+    color:rgba(42,33,25,.66);
+    margin:clamp(26px,4vw,40px) 4px 0 0;
+    transform:rotate(-1.5deg);
+  }
+  .photo-strip{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:clamp(8px,1.8vw,20px);
+    margin-top:14px;
+    flex-wrap:nowrap;
+  }
+  .snap{
+    position:relative;
+    margin:0;
+    background:#fffdf6;
+    padding:9px 9px 38px;
+    width:clamp(112px,20.5vw,204px);
+    box-shadow:0 20px 34px -20px rgba(52,36,16,.8);
+    transform:rotate(var(--r,-2deg));
+    transition:transform .4s cubic-bezier(.2,.7,.3,1), box-shadow .4s ease;
+    z-index:1;
+  }
+  .snap:nth-child(1){--r:-3.4deg;z-index:2;}
+  .snap:nth-child(2){--r:2deg;margin-top:20px;z-index:3;}
+  .snap:nth-child(3){--r:-1.4deg;margin-top:-2px;z-index:2;}
+  .snap:nth-child(4){--r:3deg;margin-top:16px;z-index:1;}
+  .snap:hover{
+    transform:rotate(0deg) translateY(-7px) scale(1.03);
+    box-shadow:0 30px 44px -22px rgba(52,36,16,.85);
+    z-index:9;
+  }
+  .snap img{
+    display:block;
+    width:100%;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    filter:saturate(1.06) contrast(1.02);
+  }
+  .snap .cap{
+    position:absolute;
+    left:2px;right:2px;bottom:8px;
+    text-align:center;
+    font-family:"Ma Shan Zheng",cursive;
+    font-size:clamp(.6rem,1.5vw,.84rem);
+    line-height:1.25;
+    color:var(--ink);
+  }
+  .snap .tape{width:64px;height:21px;top:-10px;left:50%;margin-left:-32px;}
+
   /* ---------- PROJECTS ---------- */
   .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.6vw,26px);}
   .proj{position:relative;}
@@ -457,6 +512,9 @@
   @media (max-width:640px){
     .craft-grid{grid-template-columns:1fr;}
     .hobby-grid{grid-template-columns:1fr;}
+    .photo-strip{flex-wrap:wrap;gap:14px;}
+    .snap{width:calc(50% - 10px);margin-top:0 !important;}
+    .strip-note{text-align:center;margin-right:0;}
     .topbar{padding:8px 12px;}
     .topbar nav a{font-size:.76rem;}
     .doodle.opt{display:none;}
@@ -685,6 +743,31 @@
         <p>三分钟一集的快乐谁懂。看多了反而开始挑剧本毛病，还挺上瘾。</p>
         <span class="tagline">一边吐槽一边追完</span>
       </article>
+    </div>
+
+    <p class="strip-note">—— 手机里随手拍的，一起摆出来</p>
+
+    <div class="photo-strip pop">
+      <figure class="snap">
+        <div class="tape sm"></div>
+        <img src="images/photo-1.jpg" alt="电脑上循环播放歌单">
+        <figcaption class="cap">歌单一开就是一整夜</figcaption>
+      </figure>
+      <figure class="snap">
+        <div class="tape y sm"></div>
+        <img src="images/photo-4.jpg" alt="唱片店里举着黑胶">
+        <figcaption class="cap">淘碟淘到不想走</figcaption>
+      </figure>
+      <figure class="snap">
+        <div class="tape raw sm"></div>
+        <img src="images/photo-3.jpg" alt="黑胶唱片机上的 Abbey Road">
+        <figcaption class="cap">Abbey Road 转起来</figcaption>
+      </figure>
+      <figure class="snap">
+        <div class="tape sm"></div>
+        <img src="images/photo-2.jpg" alt="耳机、旧外套和老式 DV">
+        <figcaption class="cap">耳机、旧外套、老 DV</figcaption>
+      </figure>
     </div>
   </section>
 

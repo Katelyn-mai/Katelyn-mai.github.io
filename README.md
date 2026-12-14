@@ -10,7 +10,11 @@
 .
 ├── index.html      # 单页，CSS 内联在 style，JS 内联在 script
 ├── images/
-│   └── photo.jpg   # 首屏拍立得照片（已裁掉原图底部字幅）
+│   ├── photo.jpg       # 首屏拍立得照片（已裁掉原图底部字幅）
+│   ├── photo-1.jpg     # 随手拍：深夜歌单
+│   ├── photo-2.jpg     # 随手拍：耳机、旧外套、老 DV
+│   ├── photo-3.jpg     # 随手拍：Abbey Road 黑胶
+│   └── photo-4.jpg     # 随手拍：唱片店
 ├── .nojekyll       # 关闭 Jekyll 处理，按静态文件直接发布
 └── .gitignore      # 忽略本地截图、原始未裁剪照片
 ```
